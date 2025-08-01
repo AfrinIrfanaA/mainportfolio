@@ -21,7 +21,7 @@ export const AboutSection = () => {
               I specialize in building modern web applications using the MERN stack while integrating machine learning capabilities to create smarter, more intuitive user experiences.
             </p>
             <a 
-              href="#" 
+              href="https://afrinirfanaaresume.netlify.app/" 
               className="inline-flex items-center btn-primary text-white px-8 py-4 rounded-xl text-lg font-semibold hover:shadow-2xl transition-all duration-300 transform hover:scale-105"
             >
               <Download className="w-6 h-6 mr-3" />

@@ -48,7 +48,7 @@ export const ContactSection = () => {
                   </div>
                   <div>
                     <p className="text-sm text-gray-600 dark:text-gray-400">Email</p>
-                    <p className="font-medium text-gray-900 dark:text-white">afrin.irfana@email.com</p>
+                    <p className="font-medium text-gray-900 dark:text-white">ajanthaafrin@gmail.com</p>
                   </div>
                 </div>
                 
@@ -58,7 +58,7 @@ export const ContactSection = () => {
                   </div>
                   <div>
                     <p className="text-sm text-gray-600 dark:text-gray-400">Location</p>
-                    <p className="font-medium text-gray-900 dark:text-white">San Francisco, CA</p>
+                    <p className="font-medium text-gray-900 dark:text-white">Ramanathapuram,Tamilnadu</p>
                   </div>
                 </div>
                 
@@ -68,7 +68,7 @@ export const ContactSection = () => {
                   </div>
                   <div>
                     <p className="text-sm text-gray-600 dark:text-gray-400">Phone</p>
-                    <p className="font-medium text-gray-900 dark:text-white">+1 (555) 123-4567</p>
+                    <p className="font-medium text-gray-900 dark:text-white">+91-9876543210</p>
                   </div>
                 </div>
               </div>
@@ -78,13 +78,13 @@ export const ContactSection = () => {
             <div className="space-y-4">
               <h4 className="text-lg font-semibold text-gray-900 dark:text-white">Follow Me</h4>
               <div className="flex space-x-4">
-                <a href="#" className="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center text-white hover:bg-blue-700 transition-colors">
+                <a href="https://x.com/Afrinajantha" className="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center text-white hover:bg-blue-700 transition-colors">
                   <Twitter className="w-5 h-5" />
                 </a>
-                <a href="#" className="w-10 h-10 bg-blue-800 rounded-full flex items-center justify-center text-white hover:bg-blue-900 transition-colors">
+                <a href="https://www.linkedin.com/in/afrinirfanaa/" className="w-10 h-10 bg-blue-800 rounded-full flex items-center justify-center text-white hover:bg-blue-900 transition-colors">
                   <Linkedin className="w-5 h-5" />
                 </a>
-                <a href="#" className="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center text-white hover:bg-gray-900 transition-colors">
+                <a href="https://github.com/AfrinIrfanaA" className="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center text-white hover:bg-gray-900 transition-colors">
                   <Github className="w-5 h-5" />
                 </a>
               </div>

@@ -1,0 +1,9 @@
+@echo off
+echo Starting Portfolio Development Server...
+echo.
+echo Installing dependencies if needed...
+call npm install
+echo.
+echo Starting the server...
+call npx cross-env NODE_ENV=development npx tsx server/index.ts
+pause

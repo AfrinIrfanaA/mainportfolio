@@ -3,40 +3,40 @@ import { Award } from 'lucide-react';
 export const CertificationsSection = () => {
   const certifications = [
     {
-      title: "AWS Machine Learning Certification",
-      issuer: "Amazon Web Services",
-      date: "2023",
-      icon: "☁️"
+      title: "MERN Stack Internship",
+      issuer: "VEI Technologies",
+      date: "2024",
+      icon: "🖥️"
     },
     {
-      title: "Google AI Certification",
-      issuer: "Google Cloud",
-      date: "2023", 
-      icon: "🧠"
+      title: "Machine Learning with Python",
+      issuer: "LinkedIn Learning",
+      date: "2024",
+      icon: "📈"
     },
     {
-      title: "Microsoft Azure AI Engineer",
-      issuer: "Microsoft",
-      date: "2022",
-      icon: "⚡"
-    },
-    {
-      title: "Deep Learning Specialization",
-      issuer: "Coursera",
-      date: "2022",
-      icon: "🎓"
-    },
-    {
-      title: "React Developer Certification",
-      issuer: "Meta",
-      date: "2023",
+      title: "React.js Development",
+      issuer: "LinkedIn Learning",
+      date: "2024",
       icon: "⚛️"
     },
     {
-      title: "MongoDB Certified Developer",
-      issuer: "MongoDB University", 
-      date: "2022",
-      icon: "🍃"
+      title: "Mobile App for Direct Market Access – Idea Presentation",
+      issuer: "Velammal College of Engineering and Technology",
+      date: "2024",
+      icon: "📱"
+    },
+    {
+      title: "Hackathon Participation",
+      issuer: "MIC and AICTE",
+      date: "2023 & 2024",
+      icon: "🏁"
+    },
+    {
+      title: "PHP and MySQL",
+      issuer: "Spoken Tutorial",
+      date: "2024",
+      icon: "🐘"
     }
   ];
 
@@ -50,7 +50,7 @@ export const CertificationsSection = () => {
             Continuous learning and professional development in cutting-edge technologies
           </p>
         </div>
-        
+
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {certifications.map((cert, index) => (
             <div key={index} className="card-hover bg-white dark:bg-slate-700 p-6 rounded-xl shadow-lg text-center">
