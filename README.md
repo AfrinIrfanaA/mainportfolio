@@ -73,3 +73,41 @@ Minimal static website introducing myself, my background, and interests. A simpl
 💻 Source Code: GitHub
 🛠️ Tech Stack: HTML, CSS
 
+## Getting started
+
+1. Install dependencies:
+
+   ```sh
+   npm install
+   ```
+
+2. Copy `.env.example` to `.env` in the repository root and fill in the EmailJS
+   values described below.
+3. Start the development server:
+
+   ```sh
+   npm run dev
+   ```
+
+Create a production build with `npm run build`.
+
+## Contact form (EmailJS)
+
+The contact form sends messages through [EmailJS](https://www.emailjs.com/).
+Create an EmailJS email service and template, then set these values in the root
+`.env` file:
+
+| Variable | EmailJS dashboard value |
+| --- | --- |
+| `VITE_EMAILJS_SERVICE_ID` | Service ID from **Email Services** |
+| `VITE_EMAILJS_TEMPLATE_ID` | Template ID from **Email Templates** |
+| `VITE_EMAILJS_PUBLIC_KEY` | Public key from **Account** |
+
+Use the Service ID from the same EmailJS account that owns the template. The
+service must be configured and active. Restart the Vite server after changing
+`.env` values.
+
+Vite exposes `VITE_` variables in the browser bundle, so only use the
+EmailJS public key here; never put private keys or other secrets in these
+variables. For deployment, configure the same variables in your hosting
+provider's environment settings. Do not commit `.env`.
