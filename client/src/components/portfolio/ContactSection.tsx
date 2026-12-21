@@ -191,10 +191,10 @@ export const ContactSection = () => {
                       Phone
                     </p>
                     <a
-                      href="tel:+917708492820"
+                      href=""
                       className="font-medium text-gray-900 dark:text-white hover:text-blue-600"
                     >
-                      +91-7708492820
+                      +91-******2820
                     </a>
                   </div>
 
