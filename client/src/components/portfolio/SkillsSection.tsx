@@ -24,7 +24,7 @@ export const SkillsSection = () => {
       title: "Tools",
       icon: <Settings className="w-12 h-12 text-orange-600 mx-auto" />,
       bgColor: "bg-orange-50 dark:bg-orange-900/20",
-      skills: ["GitHub", "Postman", "Netlify", "Figma"]
+      skills: ["GitHub", "Postman", "Netlify", "Figma", "Docker"]
     }
   ];
 
